@@ -1,0 +1,104 @@
+Phase 1 – Evolution
+
+Two separate AI populations evolve inside their own environments. They start relatively simple and gradually develop traits that help them survive.
+
+
+Phase 2 – Preparation
+
+Each AI gets a limited number of generations or simulation steps to improve its abilities and develop a strategy.
+
+
+Phase 3 – Gladiator battle
+
+The two evolved agents enter the same arena. They fight using the abilities and strategies they've developed. One wins, or both are destroyed.
+
+
+Each agent having these properties:
+Property	Purpose
+
+Health	How much damage it can take
+
+Energy	Used to move and attack
+
+Speed	How quickly it moves
+
+Strength	How much damage it deals
+
+Defence	How much damage it blocks
+
+Vision	How far it can see
+
+Intelligence	How effectively it makes decisions
+
+
+Enemy is nearby → plan and attack/gladiator fight to the death.
+
+Health is low → retreat, regroup, heal or fight it out.
+
+Energy is low → conserve energy/stamina.
+
+Enemy is weak → pursue, pressure.
+
+
+
+Genetic Algorithm:
+
+Create a population of AI agents.
+
+Give them random starting characteristics.
+
+
+Let them compete in a survival environment.
+
+
+Measure how successful each agent was.
+
+
+Keep the best-performing agents.
+
+
+Combine their genetic characteristics.
+
+
+Introduce random mutations.
+
+
+Repeat for a set number of generations.
+
+
+
+2 different environments for each ai:
+
+Over time, the population should become better adapted to its environment.
+If you only reward surviving, your AI might evolve into something that simply avoids everything. You need to design a fitness system that rewards the behaviours you actually want.
+
+
+- Alpha evolves in an environment with lots of resources but dangerous terrain.
+- Beta evolves in an environment with fewer resources but more open space.
+This could produce two very different fighting styles.
+
+Your environment could contain:
+- Food or energy sources.
+- Walls and obstacles.
+- Dangerous terrain.
+- Other organisms.
+- Limited space.
+
+
+This is where Conway's Game of Life inspiration comes in.
+
+You could use a grid where each cell has a state, and the world updates every simulation tick. Unlike traditional Conway's Game of Life, however, your grid would contain resources, hazards and moving organisms.
+
+
+File	Responsibility
+
+main.py	Runs the whole simulation
+
+agent.py	Defines an AI agent
+
+evolution.py	Handles genetic algorithms
+
+arena.py	Creates and updates the
+environment
+
+battle.py	Handles the final fight
